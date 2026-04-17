@@ -1,70 +1,60 @@
-# Getting Started with Create React App
+# 🌿 Curalog
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Curalog** is a personal health and life management app designed to help you stay on top of your wellbeing, family, and daily routine — all in one place.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+- **Smart Dashboard** — Personalized greeting based on time of day, family info summary, and upcoming reminders at a glance
+- **😄 Mood Tracker** — Log your daily mood with an emoji, visible on both the dashboard and calendar
+- **🔔 Reminders** — Set time-based reminders with browser notifications; split into upcoming and past
+- **🩺 Health Log** — Journal how you're feeling with mood tags, searchable entries, and AI-powered health insights
+- **🤖 AI Health Insights** — Get a warm, personalized summary of your recent health entries powered by Claude AI
+- **📅 Calendar** — View and manage appointments with your mood history displayed on each day
+- **🌙 Day / Night Mode** — Automatically switches between a bright daytime theme and a dark nighttime theme
+- **⚙️ Settings** — Edit your personal info, family details, caretaker, and location anytime
 
-### `npm start`
+## 🚀 Getting Started
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Prerequisites
+- Node.js installed on your machine
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Installation
 
-### `npm test`
+```bash
+git clone https://github.com/YOUR_USERNAME/curalog.git
+cd curalog
+npm install
+npm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+The app will open at `http://localhost:3000`.
 
-### `npm run build`
+## 🛠️ Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **React** (Create React App)
+- **Claude AI API** (Anthropic) — for AI health insights
+- **localStorage** — for persistent data storage
+- **Web Notifications API** — for reminder alerts
+- **CSS Variables** — for theming and day/night mode
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📁 Project Structure
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```
+curalog/
+├── public/
+├── src/
+│   ├── App.js        # Entire app in one clean file
+│   └── index.js      # React entry point
+├── .gitignore
+└── package.json
+```
 
-### `npm run eject`
+## ⚠️ Notes
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- All data is stored locally in the browser (localStorage) — no backend required
+- The AI health insight feature uses the Anthropic API
+- Notifications require browser permission to work
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 👩‍💻 Author
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Made by Prajakta
